@@ -1,7 +1,7 @@
 ---
-title: "Semana Agustiniana"
-draft: "true"
+title: "Agustinos con el Papa"
+draft: "false"
 ---
-![Semana-Agustiniana](../images/Semana-Agustiniana.png)
-https://agustinos.es/semana-vocacional-agustiniana-con-el-lema-dios-nos-suena-agustinos/
+[![Agustinos con el Papa](../images/conelpapa.png)](https://agustinosconelpapa.com/)
 
+El Papa al día.
