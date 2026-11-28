@@ -1,6 +1,6 @@
 ---
 title: "Beatificación seminaristas"
-draft: "false"
+draft: "true"
 ---
 
 
