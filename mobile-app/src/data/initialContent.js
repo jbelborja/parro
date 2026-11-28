@@ -164,6 +164,13 @@ export const initialContent = {
   ],
   "toma-y-lee": [
     {
+      "date": "2026-11-29",
+      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-11-29/26-11-29%20I%20Adviento%20B.pdf",
+      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-11-29/",
+      "summary": "<p>Dió a cada uno su tarea.  Mc 13.34\n\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n    \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-26-11-29/26-11-29%20I%20Adviento%20B.pdf\" download>26-11-29 I Adviento B.pdf</a>\n  \n</p>",
+      "title": "Domingo 2026-11-29"
+    },
+    {
       "date": "2026-11-22",
       "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-11-22/26-11-22%20Cristo%20Rey.pdf",
       "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-11-22/",
@@ -190,6 +197,13 @@ export const initialContent = {
       "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-11-01/",
       "summary": "<p>Amarás al Señor tu Dios   MT 22,37</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n    \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-26-11-01/26-11-01%20XXXI%20domingo-a.pdf\" download>26-11-01-domingo-a.pdf</a>\n  \n</p>",
       "title": "Domingo 2026-11-01"
+    },
+    {
+      "date": "2026-10-29",
+      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-10-29/26-11-29%20I%20Adviento%20B.pdf",
+      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-10-29/",
+      "summary": "<p>Dió a cada uno su tarea.  Mc 13-34</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n    \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-26-10-29/26-11-29%20I%20Adviento%20B.pdf\" download>26-11-29 I Adviento B.pdf</a>\n  \n</p>",
+      "title": "Domingo 2026-10-29"
     },
     {
       "date": "2026-10-25",
@@ -498,20 +512,6 @@ export const initialContent = {
       "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-11-01/",
       "summary": "<p>Fué Jesús desde Galilea al Jordán&hellip; Mt 3.13</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-11-01/26-01-11-tl-a.pdf\" download>26-01-11 TL- A</a>\n  \n</p>",
       "title": "Domingo 11.01.2026"
-    },
-    {
-      "date": "2026-01-06",
-      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-dia-de-reyes-06-01/06-01-2026-epifania.pdf",
-      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-dia-de-reyes-06-01/",
-      "summary": "<p>Le ofrecieron regalos Mt. 1.18</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-dia-de-reyes-06-01/06-01-2026-epifania.pdf\" download>06.01.2026 EPIFANIA</a>\n  \n</p>",
-      "title": "DIA DE REYES 06.01.2026"
-    },
-    {
-      "date": "2026-01-04",
-      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-4-01/26-01-04-tl-a.pdf",
-      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-4-01/",
-      "summary": "<p>A Dios nadie le ha visto nunca&hellip; Jn 1.18</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-4-01/26-01-04-tl-a.pdf\" download>26-01-04 TL- A</a>\n  \n</p>",
-      "title": "Domingo 4.01.2026"
     }
   ]
 };
