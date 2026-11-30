@@ -1,10 +1,10 @@
 ---
 categories:
 - cineforum
-date: '2026-11-28'
+date: '2026-11-29'
 draft: false
 title: Pequeña miss sunsine.
 ---
 ![](sunsine.png)
-+++
-[Pequeña Miss sunsine](sunsine.pdf)
+
+[La pequeña Miss Sunsine](sunsine.pdf)

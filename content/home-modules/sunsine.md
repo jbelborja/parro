@@ -2,4 +2,5 @@
 title: "Cineforum."
 draft: "false"
 ---
-![sunsine.png](sunsine.png)
+
+[![Cineforum](../images/sunsine.png)](../actividades/cineforum/sunsine)

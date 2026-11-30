@@ -1,17 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="Toma y lee 29.11.26">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/content/actividades/cineforum/sunsine/index.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/content/actividades/cineforum/sunsine/sunsine.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/content/actividades/cineforum/sunsine/sunsine.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/content/home-modules/5-Coro Infantil33.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/content/home-modules/sunsine.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/content/home-modules/sunsine.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/actividades/cineforum/dientesdiablo/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/actividades/cineforum/dientesdiablo/index.md" afterDir="false" />
+    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="no salen los home-modules">
+      <change afterPath="$PROJECT_DIR$/static/images/sunsine.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/actividades/cineforum/dientesdiablo/el-autor.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/actividades/cineforum/sunsine/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/actividades/cineforum/sunsine/index.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/home-modules/merienda.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/merienda.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/home-modules/sunsine.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/sunsine.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,6 +24,7 @@
     <option name="BRANCH" value="origin/main" />
   </component>
   <component name="Git.Settings">
+    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
         <entry key="$PROJECT_DIR$" value="main" />
@@ -69,10 +66,10 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "rama1",
-    "git.auto.fetch.suggestion.counter": "1",
+    "git.auto.fetch.suggestion.counter": "2",
     "kotlin-language-version-configured": "true",
     "kronk.content.tree.expanded.paths": "",
-    "last_opened_file_path": "/home/juan/parro1/content/home-modules",
+    "last_opened_file_path": "/home/juan/parro1/static/images",
     "nodejs_package_manager_path": "npm",
     "run.code.analysis.last.selected.profile": "pProject Default",
     "settings.editor.selected.configurable": "vcs.Git"
@@ -80,11 +77,11 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/static/images" />
       <recent name="$PROJECT_DIR$/content/home-modules" />
       <recent name="$PROJECT_DIR$/content/actividades/cineforum" />
       <recent name="$PROJECT_DIR$/content/toma-y-lee" />
       <recent name="$PROJECT_DIR$/content/toma-y-lee/toma-y-lee-domingo-26-11-22" />
-      <recent name="$PROJECT_DIR$/content/noticias/jornadapobres" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/content/home-modules" />
@@ -120,14 +117,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1792768135857</updated>
-    </task>
-    <task id="LOCAL-00027" summary="26.10 mañana">
-      <option name="closed" value="true" />
-      <created>1793127889553</created>
-      <option name="number" value="00027" />
-      <option name="presentableId" value="LOCAL-00027" />
-      <option name="project" value="LOCAL" />
-      <updated>1793127889553</updated>
     </task>
     <task id="LOCAL-00028" summary="26.10 mañana">
       <option name="closed" value="true" />
@@ -513,7 +502,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795864580323</updated>
     </task>
-    <option name="localTasksCounter" value="76" />
+    <task id="LOCAL-00076" summary="no salen los home-modules">
+      <option name="closed" value="true" />
+      <created>1795879265233</created>
+      <option name="number" value="00076" />
+      <option name="presentableId" value="LOCAL-00076" />
+      <option name="project" value="LOCAL" />
+      <updated>1795879265233</updated>
+    </task>
+    <option name="localTasksCounter" value="77" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -551,6 +548,7 @@
     <MESSAGE value="Toma y lee 22.11.26" />
     <MESSAGE value="El papa al dia" />
     <MESSAGE value="Toma y lee 29.11.26" />
-    <option name="LAST_COMMIT_MESSAGE" value="Toma y lee 29.11.26" />
+    <MESSAGE value="no salen los home-modules" />
+    <option name="LAST_COMMIT_MESSAGE" value="no salen los home-modules" />
   </component>
 </project>
