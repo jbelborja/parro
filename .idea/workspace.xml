@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="cineforuum lunes">
-      <change beforePath="$PROJECT_DIR$/content/home-modules/agape1.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/agape1.pdf" afterDir="false" />
+    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="quito cineforum">
+      <change afterPath="$PROJECT_DIR$/content/images/cineforum.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/actividades/cineforum/sunsine/dientesdiablo.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/actividades/cineforum/sunsine/el-autor.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/home-modules/sunsine.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/cineforum.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/home-modules/sunsine.png" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/cineforum.png" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,7 +69,7 @@
     &quot;git.auto.fetch.suggestion.counter&quot;: &quot;2&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;kronk.content.tree.expanded.paths&quot;: &quot;&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/juan/parro1/static/images&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/juan/parro1/content/images&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;
@@ -72,11 +77,11 @@
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/content/images" />
       <recent name="$PROJECT_DIR$/static/images" />
       <recent name="$PROJECT_DIR$/content/home-modules" />
       <recent name="$PROJECT_DIR$/content/actividades/cineforum" />
       <recent name="$PROJECT_DIR$/content/toma-y-lee" />
-      <recent name="$PROJECT_DIR$/content/toma-y-lee/toma-y-lee-domingo-26-11-22" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/content/home-modules" />
@@ -112,14 +117,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1792768135857</updated>
-    </task>
-    <task id="LOCAL-00030" summary="26.10 mañana">
-      <option name="closed" value="true" />
-      <created>1793620780688</created>
-      <option name="number" value="00030" />
-      <option name="presentableId" value="LOCAL-00030" />
-      <option name="project" value="LOCAL" />
-      <updated>1793620780688</updated>
     </task>
     <task id="LOCAL-00031" summary="26.10 mañana">
       <option name="closed" value="true" />
@@ -505,7 +502,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796024235653</updated>
     </task>
-    <option name="localTasksCounter" value="79" />
+    <task id="LOCAL-00079" summary="agape 1 dic">
+      <option name="closed" value="true" />
+      <created>1796024938092</created>
+      <option name="number" value="00079" />
+      <option name="presentableId" value="LOCAL-00079" />
+      <option name="project" value="LOCAL" />
+      <updated>1796024938092</updated>
+    </task>
+    <option name="localTasksCounter" value="80" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -545,6 +550,7 @@
     <MESSAGE value="Toma y lee 29.11.26" />
     <MESSAGE value="no salen los home-modules" />
     <MESSAGE value="cineforuum lunes" />
-    <option name="LAST_COMMIT_MESSAGE" value="cineforuum lunes" />
+    <MESSAGE value="agape 1 dic" />
+    <option name="LAST_COMMIT_MESSAGE" value="agape 1 dic" />
   </component>
 </project>
