@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="cineforuum lunes">
+      <change beforePath="$PROJECT_DIR$/content/home-modules/agape1.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/agape1.pdf" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="module" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="Git.Merge.Settings">
+    <option name="BRANCH" value="origin/main" />
+  </component>
+  <component name="Git.Settings">
+    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;jfbel&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jbelborja/parro.git&quot;,
+    &quot;accountId&quot;: &quot;91f007e3-79a7-45bc-8653-f112391843ff&quot;
+  }
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3L6IY86Fdjx69REfIYceEAsQKkH" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Git.Working.Tree.Tab.closed.by.user&quot;: &quot;closed&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;rama1&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;2&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;kronk.content.tree.expanded.paths&quot;: &quot;&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/juan/parro1/static/images&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/static/images" />
+      <recent name="$PROJECT_DIR$/content/home-modules" />
+      <recent name="$PROJECT_DIR$/content/actividades/cineforum" />
+      <recent name="$PROJECT_DIR$/content/toma-y-lee" />
+      <recent name="$PROJECT_DIR$/content/toma-y-lee/toma-y-lee-domingo-26-11-22" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/content/home-modules" />
+      <recent name="$PROJECT_DIR$/content/noticias/formacion" />
+      <recent name="$PROJECT_DIR$/content/noticias/corona" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="parro1" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="parro1" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.27258.136" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.27258.136" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="" />
+      <created>1792768135857</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792768135857</updated>
+    </task>
+    <task id="LOCAL-00030" summary="26.10 mañana">
+      <option name="closed" value="true" />
+      <created>1793620780688</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1793620780688</updated>
+    </task>
+    <task id="LOCAL-00031" summary="26.10 mañana">
+      <option name="closed" value="true" />
+      <created>1793726219786</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1793726219786</updated>
+    </task>
+    <task id="LOCAL-00032" summary="26.10 mañana">
+      <option name="closed" value="true" />
+      <created>1793729426832</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1793729426832</updated>
+    </task>
+    <task id="LOCAL-00033" summary="26.10 mañana">
+      <option name="closed" value="true" />
+      <created>1793778287427</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1793778287427</updated>
+    </task>
+    <task id="LOCAL-00034" summary="26.10 mañana">
+      <option name="closed" value="true" />
+      <created>1793866964385</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1793866964385</updated>
+    </task>
+    <task id="LOCAL-00035" summary="26.10 mañana">
+      <option name="closed" value="true" />
+      <created>1793866989046</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1793866989046</updated>
+    </task>
+    <task id="LOCAL-00036" summary="sin el archivo grande">
+      <option name="closed" value="true" />
+      <created>1793868791949</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1793868791949</updated>
+    </task>
+    <task id="LOCAL-00037" summary="sin el archivo grande 02">
+      <option name="closed" value="true" />
+      <created>1793869091604</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1793869091604</updated>
+    </task>
+    <task id="LOCAL-00038" summary="sin el archivo grande 02">
+      <option name="closed" value="true" />
+      <created>1793869204520</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1793869204520</updated>
+    </task>
+    <task id="LOCAL-00039" summary="sin el archivo grande 02">
+      <option name="closed" value="true" />
+      <created>1793869312295</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1793869312295</updated>
+    </task>
+    <task id="LOCAL-00040" summary="sin el archivo grande 02">
+      <option name="closed" value="true" />
+      <created>1793869350644</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1793869350644</updated>
+    </task>
+    <task id="LOCAL-00041" summary="sin el archivo grande 02">
+      <option name="closed" value="true" />
+      <created>1793869388455</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1793869388455</updated>
+    </task>
+    <task id="LOCAL-00042" summary="sin el archivo grande 03">
+      <option name="closed" value="true" />
+      <created>1793869743454</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1793869743454</updated>
+    </task>
+    <task id="LOCAL-00043" summary="Ignorar videos grandes">
+      <option name="closed" value="true" />
+      <created>1793871972125</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1793871972125</updated>
+    </task>
+    <task id="LOCAL-00044" summary="Ignorar videos grandes">
+      <option name="closed" value="true" />
+      <created>1793871982300</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1793871982300</updated>
+    </task>
+    <task id="LOCAL-00045" summary="Ignorar videos grandes">
+      <option name="closed" value="true" />
+      <created>1793872013974</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1793872013974</updated>
+    </task>
+    <task id="LOCAL-00046" summary="Ignorar videos grandes">
+      <option name="closed" value="true" />
+      <created>1793877652037</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1793877652037</updated>
+    </task>
+    <task id="LOCAL-00047" summary="Ignorar videos grandes">
+      <option name="closed" value="true" />
+      <created>1793878135827</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1793878135827</updated>
+    </task>
+    <task id="LOCAL-00048" summary="Ignorar videos grandes">
+      <option name="closed" value="true" />
+      <created>1793878239870</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1793878239870</updated>
+    </task>
+    <task id="LOCAL-00049" summary="Ignorar videos grandes">
+      <option name="closed" value="true" />
+      <created>1794038684151</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1794038684151</updated>
+    </task>
+    <task id="LOCAL-00050" summary="Ignorar videos grandes">
+      <option name="closed" value="true" />
+      <created>1794041283432</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1794041283440</updated>
+    </task>
+    <task id="LOCAL-00051" summary="Toma y Lee y otros anuncios">
+      <option name="closed" value="true" />
+      <created>1794041370527</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1794041370527</updated>
+    </task>
+    <task id="LOCAL-00052" summary="Toma y Lee y otros anuncios">
+      <option name="closed" value="true" />
+      <created>1794042417420</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1794042417420</updated>
+    </task>
+    <task id="LOCAL-00053" summary="Toma y Lee y otros anuncios">
+      <option name="closed" value="true" />
+      <created>1794042589055</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1794042589055</updated>
+    </task>
+    <task id="LOCAL-00054" summary="Toma y Lee y otros anuncios">
+      <option name="closed" value="true" />
+      <created>1794061926281</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1794061926282</updated>
+    </task>
+    <task id="LOCAL-00055" summary="TyL - Faltan anuncios">
+      <option name="closed" value="true" />
+      <created>1794063687466</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1794063687466</updated>
+    </task>
+    <task id="LOCAL-00056" summary="TyL - Faltan anuncios">
+      <option name="closed" value="true" />
+      <created>1794064775824</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1794064775824</updated>
+    </task>
+    <task id="LOCAL-00057" summary="TyL - Domingo completo">
+      <option name="closed" value="true" />
+      <created>1794065641954</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1794065641954</updated>
+    </task>
+    <task id="LOCAL-00058" summary="TyL - Domingo completo">
+      <option name="closed" value="true" />
+      <created>1794067072204</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1794067072204</updated>
+    </task>
+    <task id="LOCAL-00059" summary="TyL - Domingo completo">
+      <option name="closed" value="true" />
+      <created>1794305781028</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1794305781028</updated>
+    </task>
+    <task id="LOCAL-00060" summary="10-11 agape">
+      <option name="closed" value="true" />
+      <created>1794305814342</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1794305814342</updated>
+    </task>
+    <task id="LOCAL-00061" summary="10-11 agape">
+      <option name="closed" value="true" />
+      <created>1794305831084</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1794305831084</updated>
+    </task>
+    <task id="LOCAL-00062" summary="10-11 agape">
+      <option name="closed" value="true" />
+      <created>1794306376477</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1794306376477</updated>
+    </task>
+    <task id="LOCAL-00063" summary="10-22 actualizar noticias">
+      <option name="closed" value="true" />
+      <created>1794310709379</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1794310709379</updated>
+    </task>
+    <task id="LOCAL-00064" summary="10-22 actualizar noticias tarde">
+      <option name="closed" value="true" />
+      <created>1794326387268</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1794326387269</updated>
+    </task>
+    <task id="LOCAL-00065" summary="cambio de prueba">
+      <option name="closed" value="true" />
+      <created>1794385082388</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1794385082388</updated>
+    </task>
+    <task id="LOCAL-00066" summary="cambio de prueba">
+      <option name="closed" value="true" />
+      <created>1794644285736</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1794644285737</updated>
+    </task>
+    <task id="LOCAL-00067" summary="Toma y lee del 15">
+      <option name="closed" value="true" />
+      <created>1794644321054</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1794644321054</updated>
+    </task>
+    <task id="LOCAL-00068" summary="Toma y lee del 15">
+      <option name="closed" value="true" />
+      <created>1794644517616</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1794644517616</updated>
+    </task>
+    <task id="LOCAL-00069" summary="Toma y lee del 15">
+      <option name="closed" value="true" />
+      <created>1794653144478</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1794653144478</updated>
+    </task>
+    <task id="LOCAL-00070" summary="JORNADA POBRES">
+      <option name="closed" value="true" />
+      <created>1794653420061</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1794653420061</updated>
+    </task>
+    <task id="LOCAL-00071" summary="fechas prematrimoniales">
+      <option name="closed" value="true" />
+      <created>1794920350124</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1794920350125</updated>
+    </task>
+    <task id="LOCAL-00072" summary="Toma y lee 22.11.26">
+      <option name="closed" value="true" />
+      <created>1795248592507</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1795248592508</updated>
+    </task>
+    <task id="LOCAL-00073" summary="El papa al dia">
+      <option name="closed" value="true" />
+      <created>1795262047565</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1795262047565</updated>
+    </task>
+    <task id="LOCAL-00074" summary="El papa al dia">
+      <option name="closed" value="true" />
+      <created>1795864443266</created>
+      <option name="number" value="00074" />
+      <option name="presentableId" value="LOCAL-00074" />
+      <option name="project" value="LOCAL" />
+      <updated>1795864443266</updated>
+    </task>
+    <task id="LOCAL-00075" summary="Toma y lee 29.11.26">
+      <option name="closed" value="true" />
+      <created>1795864580323</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1795864580323</updated>
+    </task>
+    <task id="LOCAL-00076" summary="no salen los home-modules">
+      <option name="closed" value="true" />
+      <created>1795879265233</created>
+      <option name="number" value="00076" />
+      <option name="presentableId" value="LOCAL-00076" />
+      <option name="project" value="LOCAL" />
+      <updated>1795879265233</updated>
+    </task>
+    <task id="LOCAL-00077" summary="no salen los home-modules">
+      <option name="closed" value="true" />
+      <created>1796024143192</created>
+      <option name="number" value="00077" />
+      <option name="presentableId" value="LOCAL-00077" />
+      <option name="project" value="LOCAL" />
+      <updated>1796024143192</updated>
+    </task>
+    <task id="LOCAL-00078" summary="cineforuum lunes">
+      <option name="closed" value="true" />
+      <created>1796024235653</created>
+      <option name="number" value="00078" />
+      <option name="presentableId" value="LOCAL-00078" />
+      <option name="project" value="LOCAL" />
+      <updated>1796024235653</updated>
+    </task>
+    <option name="localTasksCounter" value="79" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="23 tartde1" />
+    <MESSAGE value="23 tartde2" />
+    <MESSAGE value="26.10 mañana" />
+    <MESSAGE value="sin el archivo grande" />
+    <MESSAGE value="sin el archivo grande 02" />
+    <MESSAGE value="sin el archivo grande 03" />
+    <MESSAGE value="Ignorar videos grandes" />
+    <MESSAGE value="Toma y Lee y otros anuncios" />
+    <MESSAGE value="TyL - Faltan anuncios" />
+    <MESSAGE value="TyL - Domingo completo" />
+    <MESSAGE value="10-11 agape" />
+    <MESSAGE value="10-22 actualizar noticias" />
+    <MESSAGE value="10-22 actualizar noticias tarde" />
+    <MESSAGE value="cambio de prueba" />
+    <MESSAGE value="Toma y lee del 15" />
+    <MESSAGE value="JORNADA POBRES" />
+    <MESSAGE value="fechas prematrimoniales" />
+    <MESSAGE value="Toma y lee 22.11.26" />
+    <MESSAGE value="El papa al dia" />
+    <MESSAGE value="Toma y lee 29.11.26" />
+    <MESSAGE value="no salen los home-modules" />
+    <MESSAGE value="cineforuum lunes" />
+    <option name="LAST_COMMIT_MESSAGE" value="cineforuum lunes" />
+  </component>
+</project>
