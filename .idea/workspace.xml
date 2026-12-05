@@ -1,16 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="toma y lee">
-      <change afterPath="$PROJECT_DIR$/content/home-modules/Fiesta.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/content/images/fiesta.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/content/images/img.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/content/noticias/fiesta.md/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/home-modules/5-Coro Infantil.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/5-Coro Infantil.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/home-modules/7-misa-de-famlias.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/7-misa-de-famlias.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/home-modules/cateadult.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/cateadult.md" afterDir="false" />
-    </list>
+    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="toma y lee fiesta" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -119,22 +110,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1792768135857</updated>
-    </task>
-    <task id="LOCAL-00035" summary="26.10 mañana">
-      <option name="closed" value="true" />
-      <created>1793866989046</created>
-      <option name="number" value="00035" />
-      <option name="presentableId" value="LOCAL-00035" />
-      <option name="project" value="LOCAL" />
-      <updated>1793866989046</updated>
-    </task>
-    <task id="LOCAL-00036" summary="sin el archivo grande">
-      <option name="closed" value="true" />
-      <created>1793868791949</created>
-      <option name="number" value="00036" />
-      <option name="presentableId" value="LOCAL-00036" />
-      <option name="project" value="LOCAL" />
-      <updated>1793868791949</updated>
     </task>
     <task id="LOCAL-00037" summary="sin el archivo grande 02">
       <option name="closed" value="true" />
@@ -512,7 +487,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796467065360</updated>
     </task>
-    <option name="localTasksCounter" value="84" />
+    <task id="LOCAL-00084" summary="toma y lee fiesta">
+      <option name="closed" value="true" />
+      <created>1796488697887</created>
+      <option name="number" value="00084" />
+      <option name="presentableId" value="LOCAL-00084" />
+      <option name="project" value="LOCAL" />
+      <updated>1796488697887</updated>
+    </task>
+    <task id="LOCAL-00085" summary="toma y lee fiesta">
+      <option name="closed" value="true" />
+      <created>1796489063858</created>
+      <option name="number" value="00085" />
+      <option name="presentableId" value="LOCAL-00085" />
+      <option name="project" value="LOCAL" />
+      <updated>1796489063860</updated>
+    </task>
+    <option name="localTasksCounter" value="86" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -530,7 +521,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="23 tartde1" />
     <MESSAGE value="23 tartde2" />
     <MESSAGE value="26.10 mañana" />
     <MESSAGE value="sin el archivo grande" />
@@ -555,6 +545,7 @@
     <MESSAGE value="agape 1 dic" />
     <MESSAGE value="quito cineforum" />
     <MESSAGE value="toma y lee" />
-    <option name="LAST_COMMIT_MESSAGE" value="toma y lee" />
+    <MESSAGE value="toma y lee fiesta" />
+    <option name="LAST_COMMIT_MESSAGE" value="toma y lee fiesta" />
   </component>
 </project>
