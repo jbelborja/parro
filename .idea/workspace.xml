@@ -2,14 +2,14 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="toma y lee">
-      <change afterPath="$PROJECT_DIR$/content/home-modules/basida.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/content/images/BASIDA.JPG" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/home-modules/Fiesta.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/images/fiesta.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/images/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/noticias/fiesta.md/index.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/home-modules/beatificion.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/home-modules/cineforum.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/cineforum.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/noticias/pajes-de-los-reyes-magos/imagen_incrustada_1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/noticias/pajes-de-los-reyes-magos/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/noticias/pajes-de-los-reyes-magos/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toma-y-lee/toma-y-lee-domingo-26-12-06/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toma-y-lee/toma-y-lee-domingo-26-12-06/index.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/home-modules/5-Coro Infantil.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/5-Coro Infantil.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/home-modules/7-misa-de-famlias.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/7-misa-de-famlias.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/home-modules/cateadult.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/cateadult.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -71,7 +71,7 @@
     "git.auto.fetch.suggestion.counter": "2",
     "kotlin-language-version-configured": "true",
     "kronk.content.tree.expanded.paths": "",
-    "last_opened_file_path": "/home/juan/parro1/content/home-modules",
+    "last_opened_file_path": "/home/juan/parro1/content/noticias",
     "nodejs_package_manager_path": "npm",
     "run.code.analysis.last.selected.profile": "pProject Default",
     "settings.editor.selected.configurable": "vcs.Git"
@@ -79,11 +79,11 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/content/noticias" />
       <recent name="$PROJECT_DIR$/content/home-modules" />
       <recent name="$PROJECT_DIR$/content/images" />
       <recent name="$PROJECT_DIR$/content/toma-y-lee" />
       <recent name="$PROJECT_DIR$/static/images" />
-      <recent name="$PROJECT_DIR$/content/actividades/cineforum" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/content/home-modules" />
@@ -119,14 +119,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1792768135857</updated>
-    </task>
-    <task id="LOCAL-00034" summary="26.10 mañana">
-      <option name="closed" value="true" />
-      <created>1793866964385</created>
-      <option name="number" value="00034" />
-      <option name="presentableId" value="LOCAL-00034" />
-      <option name="project" value="LOCAL" />
-      <updated>1793866964385</updated>
     </task>
     <task id="LOCAL-00035" summary="26.10 mañana">
       <option name="closed" value="true" />
@@ -512,7 +504,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796457855248</updated>
     </task>
-    <option name="localTasksCounter" value="83" />
+    <task id="LOCAL-00083" summary="toma y lee">
+      <option name="closed" value="true" />
+      <created>1796467065359</created>
+      <option name="number" value="00083" />
+      <option name="presentableId" value="LOCAL-00083" />
+      <option name="project" value="LOCAL" />
+      <updated>1796467065360</updated>
+    </task>
+    <option name="localTasksCounter" value="84" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
