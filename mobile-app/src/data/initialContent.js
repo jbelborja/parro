@@ -130,7 +130,7 @@ export const initialContent = {
       "date": "2026-01-04",
       "pdf": "",
       "permalink": "https://la-vid.org/noticias/pajes-de-los-reyes-magos/",
-      "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/pajes-de-los-reyes-magos/imagen_incrustada_1.png\" alt=\"\">\n</p>",
+      "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/pajes-de-los-reyes-magos/../../images/BASIDA.JPG\" alt=\"BASIDA.jpg\">\n\nComo en años anteriores, el proyecto de los pajes de los Reyes Magos para Basida ha\nsido un éxito. Han sido muchas personas las que se han adherido a esta causa comprando\nregalos para los residentes de las casas de la ONG de Basida. Damos las gracias, de\ncorazón a todas las personas que como en años anteriores han hecho posible que estas\npersonas tengan un regalo en una dia tan señalado.</p>",
       "title": "Pajes de los Reyes Magos"
     },
     {
@@ -163,6 +163,13 @@ export const initialContent = {
     }
   ],
   "toma-y-lee": [
+    {
+      "date": "2026-12-06",
+      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-06/26-12-06%20II%20Adviento%20B.pdf",
+      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-06/",
+      "summary": "<p>Envio a mi mensajero delante de ti.  MC 1.2\n[26-12-06 I Adviento B.pdf][26-12-06 II Adviento B.pdf]</p>",
+      "title": "Domingo  2026-12-06"
+    },
     {
       "date": "2026-11-29",
       "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-11-29/26-11-29%20I%20Adviento%20B.pdf",
@@ -505,13 +512,6 @@ export const initialContent = {
       "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-18-01/",
       "summary": "<p>Este es el cordero de Dios&hellip; Jn 1.29</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-18-01/26-01-18-tl-a.pdf\" download>26-01-18 TL- A</a>\n  \n</p>",
       "title": "Domingo 18.01.2026"
-    },
-    {
-      "date": "2026-01-11",
-      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-11-01/26-01-11-tl-a.pdf",
-      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-11-01/",
-      "summary": "<p>Fué Jesús desde Galilea al Jordán&hellip; Mt 3.13</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-11-01/26-01-11-tl-a.pdf\" download>26-01-11 TL- A</a>\n  \n</p>",
-      "title": "Domingo 11.01.2026"
     }
   ]
 };
