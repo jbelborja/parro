@@ -2,12 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="quito cineforum">
-      <change afterPath="$PROJECT_DIR$/content/images/cineforum.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/toma-y-lee/toma-y-lee-domingo-26-12-06/26-12-06 II Adviento B.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/toma-y-lee/toma-y-lee-domingo-26-12-06/index.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/actividades/cineforum/sunsine/dientesdiablo.pdf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/actividades/cineforum/sunsine/el-autor.pdf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/home-modules/sunsine.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/cineforum.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/home-modules/sunsine.png" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/cineforum.png" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,31 +54,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Git.Working.Tree.Tab.closed.by.user&quot;: &quot;closed&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;rama1&quot;,
-    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;2&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;kronk.content.tree.expanded.paths&quot;: &quot;&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/juan/parro1/content/images&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Git.Working.Tree.Tab.closed.by.user": "closed",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "rama1",
+    "git.auto.fetch.suggestion.counter": "2",
+    "kotlin-language-version-configured": "true",
+    "kronk.content.tree.expanded.paths": "",
+    "last_opened_file_path": "/home/juan/parro1/content/toma-y-lee",
+    "nodejs_package_manager_path": "npm",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "vcs.Git"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/content/toma-y-lee" />
       <recent name="$PROJECT_DIR$/content/images" />
       <recent name="$PROJECT_DIR$/static/images" />
       <recent name="$PROJECT_DIR$/content/home-modules" />
       <recent name="$PROJECT_DIR$/content/actividades/cineforum" />
-      <recent name="$PROJECT_DIR$/content/toma-y-lee" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/content/home-modules" />
@@ -117,14 +114,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1792768135857</updated>
-    </task>
-    <task id="LOCAL-00031" summary="26.10 mañana">
-      <option name="closed" value="true" />
-      <created>1793726219786</created>
-      <option name="number" value="00031" />
-      <option name="presentableId" value="LOCAL-00031" />
-      <option name="project" value="LOCAL" />
-      <updated>1793726219786</updated>
     </task>
     <task id="LOCAL-00032" summary="26.10 mañana">
       <option name="closed" value="true" />
@@ -510,7 +499,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796024938092</updated>
     </task>
-    <option name="localTasksCounter" value="80" />
+    <task id="LOCAL-00080" summary="quito cineforum">
+      <option name="closed" value="true" />
+      <created>1796132520167</created>
+      <option name="number" value="00080" />
+      <option name="presentableId" value="LOCAL-00080" />
+      <option name="project" value="LOCAL" />
+      <updated>1796132520167</updated>
+    </task>
+    <option name="localTasksCounter" value="81" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -551,6 +548,7 @@
     <MESSAGE value="no salen los home-modules" />
     <MESSAGE value="cineforuum lunes" />
     <MESSAGE value="agape 1 dic" />
-    <option name="LAST_COMMIT_MESSAGE" value="agape 1 dic" />
+    <MESSAGE value="quito cineforum" />
+    <option name="LAST_COMMIT_MESSAGE" value="quito cineforum" />
   </component>
 </project>
