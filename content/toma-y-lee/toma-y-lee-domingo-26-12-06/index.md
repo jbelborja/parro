@@ -5,5 +5,5 @@ categories: ["toma-y-lee"]
 draft: false
 ---
 
-Dió a cada uno su tarea.  Mc 13.34
+Envio a mi mensajero delante de ti.  MC 1.2
 [26-12-06 I Adviento B.pdf][26-12-06 II Adviento B.pdf]
