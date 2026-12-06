@@ -2,7 +2,7 @@
 title: "Agape"
 draft: "false"
 ---
-![](../images/agape.png)
+![agape.png](../images/agape.png)
 
-[Programación semanal del grupo](/home-modules/agape1.pdf)
+[Programación semanal del grupo](../images/agape.pdf)
 

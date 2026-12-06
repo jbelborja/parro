@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="toma y lee fiesta" />
+    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="toma y lee fiesta">
+      <change afterPath="$PROJECT_DIR$/content/images/agape.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/home-modules/agape.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/agape.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -62,7 +66,7 @@
     "git.auto.fetch.suggestion.counter": "2",
     "kotlin-language-version-configured": "true",
     "kronk.content.tree.expanded.paths": "",
-    "last_opened_file_path": "/home/juan/parro1/content/noticias",
+    "last_opened_file_path": "/home/juan/parro1/content/images",
     "nodejs_package_manager_path": "npm",
     "run.code.analysis.last.selected.profile": "pProject Default",
     "settings.editor.selected.configurable": "vcs.Git"
@@ -70,9 +74,9 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/content/images" />
       <recent name="$PROJECT_DIR$/content/noticias" />
       <recent name="$PROJECT_DIR$/content/home-modules" />
-      <recent name="$PROJECT_DIR$/content/images" />
       <recent name="$PROJECT_DIR$/content/toma-y-lee" />
       <recent name="$PROJECT_DIR$/static/images" />
     </key>
@@ -110,14 +114,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1792768135857</updated>
-    </task>
-    <task id="LOCAL-00038" summary="sin el archivo grande 02">
-      <option name="closed" value="true" />
-      <created>1793869204520</created>
-      <option name="number" value="00038" />
-      <option name="presentableId" value="LOCAL-00038" />
-      <option name="project" value="LOCAL" />
-      <updated>1793869204520</updated>
     </task>
     <task id="LOCAL-00039" summary="sin el archivo grande 02">
       <option name="closed" value="true" />
@@ -503,7 +499,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796489110816</updated>
     </task>
-    <option name="localTasksCounter" value="87" />
+    <task id="LOCAL-00087" summary="toma y lee fiesta">
+      <option name="closed" value="true" />
+      <created>1796490610324</created>
+      <option name="number" value="00087" />
+      <option name="presentableId" value="LOCAL-00087" />
+      <option name="project" value="LOCAL" />
+      <updated>1796490610324</updated>
+    </task>
+    <option name="localTasksCounter" value="88" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
