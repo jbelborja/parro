@@ -1,6 +1,12 @@
 name: Build Mobile App
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'mobile-app/**'
+      - '.github/workflows/build-mobile.yaml'
   workflow_dispatch:
     inputs:
       platform:
@@ -20,7 +26,7 @@ permissions:
 jobs:
   build-android:
     runs-on: ubuntu-latest
-    if: inputs.platform == 'android' || inputs.platform == 'all'
+    if: github.event_name == 'push' || inputs.platform == 'android' || inputs.platform == 'all'
     defaults:
       run:
         working-directory: ./mobile-app
@@ -100,7 +106,7 @@ jobs:
 
   build-ios:
     runs-on: macos-14
-    if: inputs.platform == 'ios' || inputs.platform == 'all'
+    if: github.event_name == 'push' || inputs.platform == 'ios' || inputs.platform == 'all'
     defaults:
       run:
         working-directory: ./mobile-app
@@ -123,43 +129,7 @@ jobs:
           if [ -n "$GOOGLE_SERVICE_INFO_PLIST" ]; then
             echo "$GOOGLE_SERVICE_INFO_PLIST" > GoogleService-Info.plist
           else
-            echo "Aviso: GOOGLE_SERVICE_INFO_PLIST no configurado, creando archivo dummy para prebuild"
-            cat << 'EOF' > GoogleService-Info.plist
-          <?xml version="1.0" encoding="UTF-8"?>
-          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-          <plist version="1.0">
-          <dict>
-            <key>CLIENT_ID</key>
-            <string>dummy.apps.googleusercontent.com</string>
-            <key>REVERSED_CLIENT_ID</key>
-            <string>com.googleusercontent.apps.dummy</string>
-            <key>API_KEY</key>
-            <string>AIzaSyDummy</string>
-            <key>GCM_SENDER_ID</key>
-            <string>168683254656</string>
-            <key>PLIST_VERSION</key>
-            <string>1</string>
-            <key>BUNDLE_ID</key>
-            <string>com.jbelborja.parro</string>
-            <key>PROJECT_ID</key>
-            <string>parro-f3594</string>
-            <key>STORAGE_BUCKET</key>
-            <string>parro-f3594.firebasestorage.app</string>
-            <key>IS_ADS_ENABLED</key>
-            <false/>
-            <key>IS_ANALYTICS_ENABLED</key>
-            <false/>
-            <key>IS_APPINVITE_ENABLED</key>
-            <true/>
-            <key>IS_GCM_ENABLED</key>
-            <true/>
-            <key>IS_SIGNIN_ENABLED</key>
-            <true/>
-            <key>GOOGLE_APP_ID</key>
-            <string>1:168683254656:ios:dummy</string>
-          </dict>
-          </plist>
-          EOF
+            echo "::warning::GOOGLE_SERVICE_INFO_PLIST is not configured; Firebase notifications will not work in this build."
           fi
 
       - name: Cache CocoaPods
@@ -254,7 +224,7 @@ jobs:
 
           pod install --repo-update
 
-      - name: Build iOS App (.app / .ipa)
+      - name: Build iOS Simulator app
         working-directory: ./mobile-app/ios
         run: |
           WORKSPACE_NAME=$(basename *.xcworkspace .xcworkspace)
@@ -265,11 +235,10 @@ jobs:
             -workspace "${WORKSPACE_NAME}.xcworkspace" \
             -scheme "$WORKSPACE_NAME" \
             -configuration Release \
-            -destination 'generic/platform=iOS' \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
-            CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGN_IDENTITY="" \
             CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES=YES \
             IPHONEOS_DEPLOYMENT_TARGET=13.4 \
             build 2>&1 | tee xcodebuild.log || {
@@ -278,25 +247,24 @@ jobs:
               exit 65
             }
 
-          # Empaquetar el .app resultante en un .ipa
-          mkdir -p Payload
-          cp -r build/Build/Products/Release-iphoneos/${WORKSPACE_NAME}.app Payload/
-          zip -r parroquia-app-ios.ipa Payload
-          mv parroquia-app-ios.ipa ../parroquia-app-ios.ipa
+          # Package the simulator .app; this is not an iPhone-installable IPA.
+          APP_PATH="build/Build/Products/Release-iphonesimulator/${WORKSPACE_NAME}.app"
+          test -d "$APP_PATH"
+          ditto -c -k --sequesterRsrc --keepParent "$APP_PATH" ../parroquia-app-ios-simulator.zip
 
-      - name: Upload iOS App Artifact (.ipa)
+      - name: Upload iOS Simulator artifact
         uses: actions/upload-artifact@v4
         with:
-          name: parroquia-app-ios
-          path: mobile-app/parroquia-app-ios.ipa
+          name: parroquia-app-ios-simulator
+          path: mobile-app/parroquia-app-ios-simulator.zip
 
-      - name: Publish iOS IPA to Release
+      - name: Publish iOS Simulator app to Release
         working-directory: .
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release view latest-build || gh release create latest-build --title "Última versión App Móvil" --notes "Compilación automática de la app parroquial" || true
-          gh release upload latest-build "mobile-app/parroquia-app-ios.ipa#parroquia-la-vid.ipa" --clobber
+          gh release upload latest-build "mobile-app/parroquia-app-ios-simulator.zip#parroquia-la-vid-ios-simulator.zip" --clobber
 
   prune-artifacts:
     runs-on: ubuntu-latest
@@ -308,7 +276,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
-          for ARTIFACT_TYPE in "parroquia-app-android" "parroquia-app-ios"; do
+          for ARTIFACT_TYPE in "parroquia-app-android" "parroquia-app-ios-simulator"; do
             echo "Procesando artefactos para: $ARTIFACT_TYPE"
             # Listar artefactos ordenados de mas reciente a mas antiguo
             gh api "repos/$REPO/actions/artifacts?per_page=100" \

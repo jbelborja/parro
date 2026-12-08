@@ -30,6 +30,9 @@ export async function requestPermissions() {
  */
 export async function subscribeToTopic(topic) {
   try {
+    const permissionGranted = await requestPermissions();
+    if (!permissionGranted) return false;
+
     await messaging().subscribeToTopic(topic);
     console.log(`Suscrito a ${topic}`);
     return true;

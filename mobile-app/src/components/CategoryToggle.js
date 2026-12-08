@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { View, Text, Switch, StyleSheet } from 'react-native';
+import { Alert, View, Text, Switch, StyleSheet } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { subscribeToTopic, unsubscribeFromTopic } from '../services/notifications';
 import { colors, shadows, radius, typography } from '../theme';
@@ -22,18 +22,23 @@ export default function CategoryToggle({ category }) {
   }, [storageKey]);
 
   const toggleSwitch = async (newValue) => {
+    const previousValue = isEnabled;
     setIsEnabled(newValue);
     try {
-      if (newValue) {
-        await subscribeToTopic(topic);
-        await AsyncStorage.setItem(storageKey, 'true');
-      } else {
-        await unsubscribeFromTopic(topic);
-        await AsyncStorage.setItem(storageKey, 'false');
+      const succeeded = newValue
+        ? await subscribeToTopic(topic)
+        : await unsubscribeFromTopic(topic);
+      if (!succeeded) {
+        throw new Error('La operación de notificaciones no se completó');
       }
+      await AsyncStorage.setItem(storageKey, String(newValue));
     } catch (e) {
       console.error('Error cambiando el estado del topic', e);
-      setIsEnabled(!newValue);
+      setIsEnabled(previousValue);
+      Alert.alert(
+        'No se pudo actualizar la suscripción',
+        'Comprueba los permisos y que Firebase esté configurado para esta versión de la app.'
+      );
     }
   };
 
