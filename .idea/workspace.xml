@@ -1,10 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="toma y lee fiesta">
-      <change afterPath="$PROJECT_DIR$/content/images/agape.pdf" afterDir="false" />
+    <list default="true" id="af18c7b0-8071-4b71-81f6-840baf3b347a" name="Changes" comment="Actualizar agape">
+      <change afterPath="$PROJECT_DIR$/content/home-modules/fiesta2026.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/home-modules/fiestaReyes2027.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/images/cabalgata2027.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/images/fiesta2026.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/noticias/fiesta/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/noticias/fiesta2026/cabalgata2027.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/noticias/fiesta2026/fiesta2026.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/noticias/fiesta2026/index.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/noticias/fiesta2026c/cabalgata2027.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/content/noticias/fiesta2026c/index.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/home-modules/agape.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/agape.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/footer-modules/2-agenda.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/footer-modules/2-agenda.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/home-modules/5-Coro Infantil.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/5-Coro Infantil.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/home-modules/Fiesta.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/home-modules/Fiesta.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/noticias/coroinfantil/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/noticias/coroinfantil/index.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/noticias/fiesta.md/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/noticias/fiesta/index.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,7 +79,7 @@
     "git.auto.fetch.suggestion.counter": "2",
     "kotlin-language-version-configured": "true",
     "kronk.content.tree.expanded.paths": "",
-    "last_opened_file_path": "/home/juan/parro1/content/images",
+    "last_opened_file_path": "/home/juan/parro1/content/noticias",
     "nodejs_package_manager_path": "npm",
     "run.code.analysis.last.selected.profile": "pProject Default",
     "settings.editor.selected.configurable": "vcs.Git"
@@ -74,13 +87,14 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/content/images" />
       <recent name="$PROJECT_DIR$/content/noticias" />
+      <recent name="$PROJECT_DIR$/content/noticias/fiesta2026" />
+      <recent name="$PROJECT_DIR$/content/noticias/fiestaReyes2027" />
       <recent name="$PROJECT_DIR$/content/home-modules" />
-      <recent name="$PROJECT_DIR$/content/toma-y-lee" />
-      <recent name="$PROJECT_DIR$/static/images" />
+      <recent name="$PROJECT_DIR$/content/noticias/fiesta.md" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/content/noticias/fiesta2026" />
       <recent name="$PROJECT_DIR$/content/home-modules" />
       <recent name="$PROJECT_DIR$/content/noticias/formacion" />
       <recent name="$PROJECT_DIR$/content/noticias/corona" />
@@ -114,14 +128,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1792768135857</updated>
-    </task>
-    <task id="LOCAL-00039" summary="sin el archivo grande 02">
-      <option name="closed" value="true" />
-      <created>1793869312295</created>
-      <option name="number" value="00039" />
-      <option name="presentableId" value="LOCAL-00039" />
-      <option name="project" value="LOCAL" />
-      <updated>1793869312295</updated>
     </task>
     <task id="LOCAL-00040" summary="sin el archivo grande 02">
       <option name="closed" value="true" />
@@ -507,7 +513,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796490610324</updated>
     </task>
-    <option name="localTasksCounter" value="88" />
+    <task id="LOCAL-00088" summary="Actualizar agape">
+      <option name="closed" value="true" />
+      <created>1796545018651</created>
+      <option name="number" value="00088" />
+      <option name="presentableId" value="LOCAL-00088" />
+      <option name="project" value="LOCAL" />
+      <updated>1796545018651</updated>
+    </task>
+    <option name="localTasksCounter" value="89" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -525,7 +539,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="23 tartde2" />
     <MESSAGE value="26.10 mañana" />
     <MESSAGE value="sin el archivo grande" />
     <MESSAGE value="sin el archivo grande 02" />
@@ -550,6 +563,7 @@
     <MESSAGE value="quito cineforum" />
     <MESSAGE value="toma y lee" />
     <MESSAGE value="toma y lee fiesta" />
-    <option name="LAST_COMMIT_MESSAGE" value="toma y lee fiesta" />
+    <MESSAGE value="Actualizar agape" />
+    <option name="LAST_COMMIT_MESSAGE" value="Actualizar agape" />
   </component>
 </project>

@@ -6,4 +6,5 @@ draft: false
 title: Fiesta de la Parroquia.
 ---
 
-![fiesta.png](../../images/fiesta.png)
+
+![img.png](img.png)

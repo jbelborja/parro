@@ -1,6 +1,6 @@
 ---
 title: "Coro Infantil"
-draft: "false"
+draft: "true"
 ---
 
 [![Coro Infantil](../images/coro.png)](../noticias/coroinfantil)
