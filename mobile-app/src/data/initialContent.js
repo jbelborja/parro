@@ -73,9 +73,9 @@ export const initialContent = {
     {
       "date": "2026-10-11",
       "pdf": "",
-      "permalink": "https://la-vid.org/noticias/fnavidad/",
-      "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/fnavidad/cabalgata2027.png\" alt=\"\">\n</p>",
-      "title": "Coro Infantil"
+      "permalink": "https://la-vid.org/noticias/cabalgata2027/",
+      "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/cabalgata2027/cabalgata2027.png\" alt=\"\">\n</p>",
+      "title": "Cabalgata Reyes 2027"
     },
     {
       "date": "2026-10-11",
