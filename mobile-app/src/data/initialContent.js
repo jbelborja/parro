@@ -153,13 +153,6 @@ export const initialContent = {
       "permalink": "https://la-vid.org/noticias/reportaje-en-video-del-belen-de-nuestra-paroquia/",
       "summary": "<p><strong>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/reportaje-en-video-del-belen-de-nuestra-paroquia/imagen_incrustada_1.jpeg\" alt=\"\">\n</strong></p>\n<p>En este enlace podemos acceder al video del belén.</p>\n<p>\n\n\n\n\n  \n  \n  \n  <a href=\"https://www.youtube.com/watch?v=AEmq0Nt43Ak\">https://www.youtube.com/watch?v=AEmq0Nt43Ak</a>\n</p>",
       "title": "Reportaje en video del Belen de nuestra Parroquia"
-    },
-    {
-      "date": "2024-12-08",
-      "pdf": "",
-      "permalink": "https://la-vid.org/noticias/fiesta-de-la-parroquia/",
-      "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/fiesta-de-la-parroquia/imagen_incrustada_1.png\" alt=\"\">\n</p>",
-      "title": "Fiesta de la Parroquia"
     }
   ],
   "toma-y-lee": [
