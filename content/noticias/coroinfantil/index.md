@@ -3,7 +3,6 @@ categories:
 - actual
 date: '2026-10-11'
 draft: true
-title: Coro Infantil
+title: Fiesta de la Parroquia
 ---
-![fiesta.jpg](fiesta.jpg)
-
+![](fiesta.jpg)
