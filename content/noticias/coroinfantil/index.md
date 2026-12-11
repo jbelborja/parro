@@ -5,6 +5,5 @@ date: '2026-10-11'
 draft: true
 title: Coro Infantil
 ---
-
-![](coro.png)
+![fiesta.jpg](fiesta.jpg)
 

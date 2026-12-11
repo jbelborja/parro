@@ -1,6 +1,6 @@
 ---
-title: "Fiestas de Navidad"
+title: "Fiesta de Navidad"
 draft: "false"
 ---
 
-[![Fiesta de Navidad](../images/FiestaNavidad.png)](../noticias/coroinfantil1)
+[![Fiesta de Navidad](../images/FiestaNavidad.png)](../noticias/fiestanavidad)
