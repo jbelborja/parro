@@ -158,6 +158,13 @@ export const initialContent = {
   "toma-y-lee": [
     {
       "date": "2026-12-06",
+      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-13/26-12-13%20III%20Adviento%20B.pdf",
+      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-13/",
+      "summary": "<p>Este es el testimonio de Juan&hellip;  Jn 1.19\n\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n    \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-26-12-13/26-12-13%20III%20Adviento%20B.pdf\" download>26-12-13 III Adviento B.pdf</a>\n  \n</p>",
+      "title": "Domingo  2026-12-13"
+    },
+    {
+      "date": "2026-12-06",
       "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-06/26-12-06%20II%20Adviento%20B.pdf",
       "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-06/",
       "summary": "<p>Envio a mi mensajero delante de ti.  MC 1.2\n[26-12-06 I Adviento B.pdf][26-12-06 II Adviento B.pdf]</p>",
@@ -498,13 +505,6 @@ export const initialContent = {
       "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-01/",
       "summary": "<p>Proclamando el Evangelio del Reino. Mt. 4,23</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-26-01/26-01-25-tl-a.pdf\" download>26-01-25 TL- A</a>\n  \n</p>",
       "title": "Domingo 25.01.2026"
-    },
-    {
-      "date": "2026-01-18",
-      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-18-01/26-01-18-tl-a.pdf",
-      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-18-01/",
-      "summary": "<p>Este es el cordero de Dios&hellip; Jn 1.29</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-18-01/26-01-18-tl-a.pdf\" download>26-01-18 TL- A</a>\n  \n</p>",
-      "title": "Domingo 18.01.2026"
     }
   ]
 };
