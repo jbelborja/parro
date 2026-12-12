@@ -1,5 +1,5 @@
 ---
-title: "Domingo  2026-12-06"
+title: "Domingo  2026-12-13"
 date: 2026-12-06T00:00:00Z
 categories: ["toma-y-lee"]
 draft: false
