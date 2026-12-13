@@ -10,4 +10,5 @@ Hay que descargar, leer y rellenar la hoja adjunta y entregarla en el despacho d
 
 ### Calendario
 
-[Calendario bautismos](calendario-bautismos.pdf)
+
+[calendario-bautizos.pdf](calendario-bautizos.pdf)
