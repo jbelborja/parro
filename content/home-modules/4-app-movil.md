@@ -7,7 +7,7 @@ full_width: true
 <div class="app-module-body">
 <div class="app-module-info">
 <p class="app-module-desc">Lleva la parroquia en tu teléfono: consulta horarios de misa, lecturas del último Toma y Lee, avisos parroquiales y recibe notificaciones de actividades en tiempo real.</p>
-<p class="app-note"><small>ℹ️ <strong>Android:</strong> Descarga directa del instalador (.apk). <strong>iOS:</strong> Archivo (.ipa) para instalación directa mediante sideloading (AltStore, Sideloadly).</small></p>
+<p class="app-note"><small>ℹ️ <strong>Android:</strong> Descarga directa del instalador (.apk).</small></p>
 </div>
 <div class="app-downloads">
 <a href="https://github.com/jbelborja/parro/releases/download/latest-build/app-release.apk" class="app-btn app-android" download title="Descargar APK para Android">
