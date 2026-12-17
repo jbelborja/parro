@@ -1,6 +1,13 @@
 {
   "noticias": [
     {
+      "date": "2026-12-16",
+      "pdf": "",
+      "permalink": "https://la-vid.org/noticias/cnavidad/",
+      "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/cnavidad/cena.jpg\" alt=\"cena.jpg\">\n</p>",
+      "title": "Cena de Navidad de jóvenes"
+    },
+    {
       "date": "2026-10-31",
       "pdf": "https://la-vid.org/noticias/charlasds/calenda.pdf",
       "permalink": "https://la-vid.org/noticias/charlasds/",
@@ -52,13 +59,6 @@
     {
       "date": "2026-10-11",
       "pdf": "",
-      "permalink": "https://la-vid.org/noticias/jornadapobres/",
-      "summary": "<p>\n\n\n\n\n  \n  \n  \n  <a href=\"https://www.conferenciaepiscopal.es/jornada-mundial-de-los-pobres-2026-materiales-y-nota-de-prensa/\">https://www.conferenciaepiscopal.es/jornada-mundial-de-los-pobres-2026-materiales-y-nota-de-prensa/</a>\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/jornadapobres/jornadapobres.png\" alt=\"jornada pobres\">\n</p>",
-      "title": "Jornada Mundial de los POBRES"
-    },
-    {
-      "date": "2026-10-11",
-      "pdf": "",
       "permalink": "https://la-vid.org/noticias/formacion/",
       "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/formacion/formacion.jpeg\" alt=\"\">\n</p>",
       "title": "Formación"
@@ -83,6 +83,13 @@
       "permalink": "https://la-vid.org/noticias/corona/",
       "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/corona/corona.png\" alt=\"\">\n</p>",
       "title": "corona de adviento"
+    },
+    {
+      "date": "2026-10-11",
+      "pdf": "",
+      "permalink": "https://la-vid.org/noticias/cena-navidad/",
+      "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/cena-navidad/cena.jpg\" alt=\"\">\n</p>",
+      "title": "Cabalgata Reyes 2027"
     },
     {
       "date": "2026-10-11",
