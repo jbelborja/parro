@@ -1,6 +1,6 @@
 ---
-title: "Cena de Navidad"
+title: "Cabalgata de Reyes"
 draft: "false"
 ---
 
-[![cena.jpg](../images/cena.jpg)][CNavidad](../noticias/CNavidad)
+[![](../images/cabalgata2027.png)](../noticias/cabalgata2027)
