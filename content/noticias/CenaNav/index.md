@@ -6,5 +6,5 @@ draft: false
 title: Cabalgata Reyes 2027
 ---
 
-![](cena.jpg)
+![](cena.png)
 

@@ -1,6 +1,6 @@
 ---
-title: "Cena de Navidad de los jóvenes de la parroquia"
+title: "Cena de Navidad"
 draft: "false"
 ---
 
-[![](../images/cena.jpg)](../noticias/CNavidad)
+[![cabalgata2027.png](../images/cabalgata2027.png)](../noticias/CenaNav)
