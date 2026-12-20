@@ -87,13 +87,6 @@
     {
       "date": "2026-10-11",
       "pdf": "",
-      "permalink": "https://la-vid.org/noticias/cena-navidad/",
-      "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/cena-navidad/cena.jpg\" alt=\"\">\n</p>",
-      "title": "Cabalgata Reyes 2027"
-    },
-    {
-      "date": "2026-10-11",
-      "pdf": "",
       "permalink": "https://la-vid.org/noticias/cabalgata2027/",
       "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/cabalgata2027/cabalgata2027.png\" alt=\"\">\n</p>",
       "title": "Cabalgata Reyes 2027"
@@ -177,6 +170,13 @@
     }
   ],
   "toma-y-lee": [
+    {
+      "date": "2026-12-20",
+      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-20/26-12-20%20IV%20adviento%20b.pdf",
+      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-20/",
+      "summary": "<p>El nombre de la virgen era Maria   LC. 1-27\n\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n    \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-26-12-20/26-12-20%20IV%20adviento%20b.pdf\" download>26-12-20 IV adviento b.pdf</a>\n  \n</p>",
+      "title": "Domingo  2026-12-20"
+    },
     {
       "date": "2026-12-13",
       "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-13/26-12-13%20III%20Adviento%20B.pdf",
@@ -519,13 +519,6 @@
       "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-01-02/",
       "summary": "<p>Lesenseñaba diciendo&hellip; Bienaventurados&hellip; MT 5,2</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-01-02/26-02-01-tl-a.pdf\" download>26-02-01 TL- A</a>\n  \n</p>",
       "title": "Domingo 01.02.2026"
-    },
-    {
-      "date": "2026-01-25",
-      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-01/26-01-25-tl-a.pdf",
-      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-01/",
-      "summary": "<p>Proclamando el Evangelio del Reino. Mt. 4,23</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-26-01/26-01-25-tl-a.pdf\" download>26-01-25 TL- A</a>\n  \n</p>",
-      "title": "Domingo 25.01.2026"
     }
   ]
 }
