@@ -346,32 +346,6 @@
     background: linear-gradient(135deg, #e0eaff 0%, #d4e0ff 100%);
     @apply border-accent/40 shadow-[0_4px_12px_rgba(59,130,246,0.15)] -translate-y-0.5;
   }
-
-  /* Visits dashboard table & JS-generated cells */
-  .visits-results table {
-    @apply w-full border-collapse text-left;
-  }
-  .visits-results th,
-  .visits-results td {
-    @apply border-b border-border px-2.5 py-3;
-  }
-  .visits-results th {
-    @apply text-muted text-[0.8rem] font-semibold;
-  }
-  .visits-results td:first-child a {
-    @apply text-primary font-medium no-underline hover:text-accent hover:underline;
-  }
-  .visits-count {
-    @apply w-[100px] tabular-nums font-bold whitespace-nowrap;
-  }
-  .visits-bar-heading,
-  .visits-bar-cell {
-    @apply w-[30%] max-sm:hidden;
-  }
-  .visits-bar {
-    @apply block min-w-[4px] h-2.5 rounded-full;
-    background: linear-gradient(90deg, var(--accent), #60a5fa);
-  }
 }
 
 @keyframes kenBurns {
