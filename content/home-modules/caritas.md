@@ -2,4 +2,5 @@
 title: "Horarios de CARITAS en Navidad"
 draft: "false"
 ---
-![](caritas.png)
+
+![caritas.png](../images/caritas.jpg)
