@@ -1,9 +1,9 @@
+import './global.css';
 import React, { useState } from 'react';
 import {
   SafeAreaView,
   View,
   Text,
-  StyleSheet,
   StatusBar,
   Image,
   TouchableOpacity,
@@ -11,7 +11,7 @@ import {
 } from 'react-native';
 import HomeScreen from './src/screens/HomeScreen';
 import SettingsScreen from './src/screens/SettingsScreen';
-import { colors, shadows, radius, typography } from './src/theme';
+import { colors } from './src/theme';
 
 const { width } = Dimensions.get('window');
 
@@ -19,110 +19,61 @@ export default function App() {
   const [currentScreen, setCurrentScreen] = useState('home'); // 'home' | 'settings'
 
   return (
-    <SafeAreaView style={styles.container}>
+    <SafeAreaView className="flex-1 bg-white">
       <StatusBar barStyle="dark-content" backgroundColor={colors.white} />
 
       {/* Header — equivalente a .site-header de la web */}
-      <View style={styles.topBar}>
+      <View className="bg-white border-b border-border shadow-sm">
         {/* Logo — mismo tratamiento que .logo-container img (height: 48px en web) */}
-        <View style={styles.logoRow}>
+        <View className="items-center justify-center py-2.5 px-5">
           <Image
             source={require('./assets/logo.png')}
-            style={styles.bigLogo}
+            style={{ width: Math.min(width - 40, 380), height: 48 }}
             resizeMode="contain"
           />
         </View>
 
         {/* Nav tabs — equivalentes a .main-nav a de la web */}
-        <View style={styles.navBar}>
+        <View className="flex-row px-1.5">
           <TouchableOpacity
-            style={[styles.navItem, currentScreen === 'home' && styles.navItemActive]}
+            className={`flex-1 py-[11px] items-center border-b-[3px] mx-0.5 ${
+              currentScreen === 'home' ? 'border-accent' : 'border-transparent'
+            }`}
             onPress={() => setCurrentScreen('home')}
           >
-            <Text style={[styles.navItemText, currentScreen === 'home' && styles.navItemTextActive]}>
+            <Text
+              className={`text-[15px] ${
+                currentScreen === 'home'
+                  ? 'text-accent font-semibold'
+                  : 'text-body font-medium'
+              }`}
+            >
               Contenidos
             </Text>
           </TouchableOpacity>
 
           <TouchableOpacity
-            style={[styles.navItem, currentScreen === 'settings' && styles.navItemActive]}
+            className={`flex-1 py-[11px] items-center border-b-[3px] mx-0.5 ${
+              currentScreen === 'settings' ? 'border-accent' : 'border-transparent'
+            }`}
             onPress={() => setCurrentScreen('settings')}
           >
-            <Text style={[styles.navItemText, currentScreen === 'settings' && styles.navItemTextActive]}>
+            <Text
+              className={`text-[15px] ${
+                currentScreen === 'settings'
+                  ? 'text-accent font-semibold'
+                  : 'text-body font-medium'
+              }`}
+            >
               Notificaciones
             </Text>
           </TouchableOpacity>
         </View>
       </View>
 
-      <View style={styles.contentArea}>
+      <View className="flex-1 bg-bg">
         {currentScreen === 'home' ? <HomeScreen /> : <SettingsScreen />}
       </View>
     </SafeAreaView>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: colors.white,
-  },
-
-  // .site-header: white bg, bottom border, shadow-sm, sticky
-  topBar: {
-    backgroundColor: colors.white,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.border,
-    ...shadows.sm,
-  },
-
-  // .logo-container: centered, padding equivalente al header-inner
-  logoRow: {
-    alignItems: 'center',
-    justifyContent: 'center',
-    paddingVertical: 10,
-    paddingHorizontal: 20,
-  },
-  bigLogo: {
-    width: Math.min(width - 40, 380),
-    height: 48,   // igual que height: 48px de .logo-container img en la web
-  },
-
-  // .main-nav: barra de pestañas con estilo de nav links
-  navBar: {
-    flexDirection: 'row',
-    paddingHorizontal: 6,
-    paddingBottom: 0,
-  },
-
-  // equivalente a .main-nav a (padding 8px 13px, border-radius --radius-md)
-  navItem: {
-    flex: 1,
-    paddingVertical: 11,
-    alignItems: 'center',
-    borderBottomWidth: 3,
-    borderBottomColor: 'transparent',
-    marginHorizontal: 2,
-    borderRadius: 0,
-  },
-  navItemActive: {
-    borderBottomColor: colors.accent,   // --accent: #3b82f6
-  },
-
-  // font-size: 0.92rem, font-weight: 500, color: --text-color
-  navItemText: {
-    fontSize: typography.sizes.base,
-    fontWeight: typography.weights.medium,
-    color: colors.text,
-  },
-  navItemTextActive: {
-    color: colors.accent,
-    fontWeight: typography.weights.semibold,
-  },
-
-  // main { background: --bg-color }
-  contentArea: {
-    flex: 1,
-    backgroundColor: colors.bg,
-  },
-});

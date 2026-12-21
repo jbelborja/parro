@@ -18,6 +18,11 @@ on:
           - all
           - android
           - ios
+      branch:
+        description: 'Rama o ref a compilar'
+        required: false
+        default: 'main'
+        type: string
 
 permissions:
   contents: write
@@ -33,6 +38,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch || github.ref }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -97,6 +104,7 @@ jobs:
           path: mobile-app/android/app/build/outputs/apk/release/app-release.apk
 
       - name: Publish Android APK to Release
+        if: (github.event_name == 'push' && github.ref_name == 'main') || (github.event_name == 'workflow_dispatch' && (inputs.branch == 'main' || (inputs.branch == '' && github.ref_name == 'main')))
         working-directory: .
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -113,6 +121,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch || github.ref }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -259,6 +269,7 @@ jobs:
           path: mobile-app/parroquia-app-ios-simulator.zip
 
       - name: Publish iOS Simulator app to Release
+        if: (github.event_name == 'push' && github.ref_name == 'main') || (github.event_name == 'workflow_dispatch' && (inputs.branch == 'main' || (inputs.branch == '' && github.ref_name == 'main')))
         working-directory: .
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

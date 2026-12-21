@@ -1,0 +1,27 @@
+{
+  "name": "parro",
+  "version": "1.0.0",
+  "description": "First readme of the repo...",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "tailwindcss -i ./themes/parroquia/assets/css/input.css -o ./themes/parroquia/static/css/main.css --minify",
+    "watch:css": "tailwindcss -i ./themes/parroquia/assets/css/input.css -o ./themes/parroquia/static/css/main.css --watch",
+    "build": "npm run build:css && hugo --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jbelborja/parro.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jbelborja/parro/issues"
+  },
+  "homepage": "https://github.com/jbelborja/parro#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

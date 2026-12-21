@@ -13,27 +13,27 @@
 </head>
 <body>
 
-    <header class="site-header">
-        <div class="container header-inner">
-            <a href="{{ "" | relLangURL }}" class="logo-container">
-                <img src="{{ "images/logo.png" | relLangURL }}" alt="{{ .Site.Title }}">
+    <header class="bg-white/95 backdrop-blur-md sticky top-0 z-[100] border-b border-border shadow-sm">
+        <div class="max-w-[1200px] mx-auto px-5 flex items-center justify-between py-2.5 gap-5">
+            <a href="{{ "" | relLangURL }}" class="flex items-center no-underline shrink-0">
+                <img src="{{ "images/logo.png" | relLangURL }}" alt="{{ .Site.Title }}" class="h-12 w-auto object-contain block">
             </a>
             
-            <button class="menu-toggle" id="mobile-menu-btn" aria-label="Abrir menú">
+            <button class="menu-toggle hidden max-[1024px]:block bg-transparent border-0 cursor-pointer p-2.5 z-[1000]" id="mobile-menu-btn" aria-label="Abrir menú">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
 
-            <nav class="main-nav" id="main-navigation">
-                <ul>
+            <nav class="main-nav flex items-center" id="main-navigation">
+                <ul class="list-none flex gap-1.5 m-0 p-0 items-center flex-nowrap">
                     {{ $currentPage := . }}
                     {{ range .Site.Menus.main }}
                         {{ if .HasChildren }}
-                            <li class="has-dropdown {{ if or ($currentPage.IsMenuCurrent "main" .) ($currentPage.HasMenuCurrent "main" .) }}active{{ end }}">
+                            <li class="has-dropdown relative flex items-center {{ if or ($currentPage.IsMenuCurrent "main" .) ($currentPage.HasMenuCurrent "main" .) }}active{{ end }}">
                                 <span class="nav-link-dropdown" role="button" tabindex="0" aria-haspopup="true">
                                     <span>{{ .Name }}</span>
-                                    <svg class="dropdown-icon" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <svg class="dropdown-icon w-2.5 h-2.5 stroke-current transition-transform duration-200 shrink-0 ml-0.5" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                         <path d="M2 4l4 4 4-4"/>
                                     </svg>
                                 </span>
@@ -44,7 +44,7 @@
                                 </ul>
                             </li>
                         {{ else }}
-                            <li class="{{ if $currentPage.IsMenuCurrent "main" . }}active{{ end }}">
+                            <li class="relative flex items-center {{ if $currentPage.IsMenuCurrent "main" . }}active{{ end }}">
                                 <a href="{{ .URL | relLangURL }}"><span>{{ .Name }}</span></a>
                             </li>
                         {{ end }}
@@ -54,13 +54,13 @@
         </div>
     </header>
 
-    <main class="container">
+    <main class="w-full max-w-[1200px] mx-auto px-5 grow py-10 max-md:py-5">
         {{ block "main" . }}{{ end }}
     </main>
 
-    <footer class="site-footer">
-        <div class="container">
-            <div class="footer-grid">
+    <footer class="bg-primary text-muted pt-[70px] pb-[30px] mt-auto">
+        <div class="max-w-[1200px] mx-auto px-5">
+            <div class="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-10 mb-[50px]">
                 {{ $footerPage := .Site.GetPage "/footer-modules" }}
                 {{ $footerModules := slice }}
                 {{ if $footerPage }}
@@ -88,7 +88,7 @@
                 {{ end }}
             </div>
             
-            <div class="footer-bottom">
+            <div class="text-center pt-[30px] border-t border-primary-light text-[0.95rem]">
                 <p>&copy; {{ now.Format "2006" }} {{ .Site.Title }}. Todos los derechos reservados.</p>
             </div>
         </div>

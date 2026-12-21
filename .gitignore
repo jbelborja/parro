@@ -2,6 +2,7 @@
 public/
 resources/
 .hugo_build.lock
+node_modules/
 
 # Archivos y carpetas temporales del sistema/editores
 .DS_Store

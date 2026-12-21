@@ -4,25 +4,25 @@
 {{ $carousel := (.Site.GetPage "/home-modules").Resources.GetMatch "*1-carrusel*" }}
 {{ if not $carousel }}{{ $carousel = .Site.GetPage "/home-modules/1-carrusel.md" }}{{ end }}
 {{ with $carousel }}
-<div class="carousel-container">
-    <div class="carousel">
+<div class="relative w-full h-[500px] overflow-hidden rounded-2xl mb-10 shadow-lg max-md:h-auto max-md:aspect-[4/3] max-md:rounded-lg max-[480px]:aspect-[3/2] max-[480px]:rounded-none max-[480px]:-mx-5 max-[480px]:w-[calc(100%+40px)]">
+    <div class="w-full h-full">
         {{ range $index, $slide := .Params.slides }}
         <div class="carousel-item {{ if eq $index 0 }}active{{ end }}">
             <img src="{{ $slide.image | relURL }}" alt="{{ $slide.title }}">
-            <div class="carousel-caption">
-                <h3>{{ $slide.title }}</h3>
-                <p>{{ $slide.caption }}</p>
+            <div class="absolute bottom-[50px] left-[60px] right-[60px] text-white z-[3] max-w-[800px] max-md:left-5 max-md:right-5 max-md:bottom-[50px] max-[480px]:bottom-[35px]">
+                <h3 class="text-[2.8rem] font-bold mb-[15px] text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.6)] leading-[1.2] max-md:text-2xl max-[480px]:text-xl">{{ $slide.title }}</h3>
+                <p class="text-[1.2rem] [text-shadow:0_1px_4px_rgba(0,0,0,0.5)] opacity-90 max-md:text-[0.95rem] max-[480px]:text-[0.85rem]">{{ $slide.caption }}</p>
             </div>
         </div>
         {{ end }}
     </div>
 
     <!-- Flechas de navegación -->
-    <button class="carousel-control prev" onclick="moveSlide(-1)" aria-label="Anterior">&#10094;</button>
-    <button class="carousel-control next" onclick="moveSlide(1)" aria-label="Siguiente">&#10095;</button>
+    <button class="absolute top-1/2 -translate-y-1/2 left-5 max-md:left-2.5 bg-white/15 hover:bg-white/35 backdrop-blur-[10px] text-white border border-white/15 w-[50px] h-[50px] max-md:w-9 max-md:h-9 rounded-full text-2xl max-md:text-base cursor-pointer z-10 transition-all duration-300 hover:scale-110 flex items-center justify-center" onclick="moveSlide(-1)" aria-label="Anterior">&#10094;</button>
+    <button class="absolute top-1/2 -translate-y-1/2 right-5 max-md:right-2.5 bg-white/15 hover:bg-white/35 backdrop-blur-[10px] text-white border border-white/15 w-[50px] h-[50px] max-md:w-9 max-md:h-9 rounded-full text-2xl max-md:text-base cursor-pointer z-10 transition-all duration-300 hover:scale-110 flex items-center justify-center" onclick="moveSlide(1)" aria-label="Siguiente">&#10095;</button>
 
     <!-- Indicadores de puntos -->
-    <div class="carousel-indicators">
+    <div class="carousel-indicators absolute bottom-[25px] max-md:bottom-[15px] left-1/2 -translate-x-1/2 flex gap-3 max-md:gap-2 z-10">
         {{ range $index, $slide := .Params.slides }}
         <span class="dot {{ if eq $index 0 }}active{{ end }}" onclick="currentSlide({{ $index }})"></span>
         {{ end }}
@@ -75,29 +75,29 @@
 {{ end }}
 
 <!-- 2. RENDERIZAR MÓDULOS INFERIORES EN GRID -->
-<div class="home-grid">
+<div class="grid grid-cols-3 max-[1024px]:grid-cols-2 max-sm:grid-cols-1 gap-[30px] max-sm:gap-5 mt-10 max-sm:mt-5">
     {{ $modules := (.Site.GetPage "/home-modules").Resources.Match "*.md" }}
     {{ range sort $modules ".Params.weight" }}
     {{ if and (ne .Name "1-carrusel.md") (not .Params.draft) }}
-    <div class="module-card{{ if .Params.full_width }} full-width{{ end }}">
-        <h2>{{ .Params.icon }} {{ .Title }}</h2>
-        <div class="module-content">
+    <div class="module-card{{ if .Params.full_width }} full-width{{ end }} p-[35px] max-[480px]:p-6 rounded-2xl bg-white shadow-md border border-border transition-all duration-300 hover:-translate-y-2 hover:shadow-lg flex flex-col overflow-hidden">
+        <h2 class="mt-0 mb-5 text-primary text-2xl max-[480px]:text-xl flex items-center gap-2.5">{{ .Params.icon }} {{ .Title }}</h2>
+        <div class="module-content text-body text-[1.05rem] overflow-hidden">
             {{ if eq .Params.type "latest-toma-y-lee" }}
                 {{ $latestTYL := first 1 (sort (where $.Site.RegularPages "Section" "toma-y-lee") "Date" "desc") }}
                 {{ range $latestTYL }}
                 <div class="latest-toma-y-lee-card">
-                    <h3 style="margin-bottom: 8px; font-size: 1.15rem; color: var(--primary);">
-                        <a href="{{ .Permalink }}" style="color: var(--primary); text-decoration: none;">{{ .Title }}</a>
+                    <h3 class="mb-2 text-[1.15rem] text-primary">
+                        <a href="{{ .Permalink }}" class="text-primary no-underline hover:text-accent">{{ .Title }}</a>
                     </h3>
                     {{ if not .Date.IsZero }}
-                    <div style="font-size: 0.85rem; color: var(--text-light); margin-bottom: 12px;">📅 {{ .Date.Format "02-01-2006" }}</div>
+                    <div class="text-[0.85rem] text-muted mb-3">📅 {{ .Date.Format "02-01-2006" }}</div>
                     {{ end }}
                     <div class="page-content">
                         {{ .Content }}
                         {{ if and (not (strings.Contains .Content "<a ")) (.Resources.GetMatch "*.pdf") }}
                             {{ with .Resources.GetMatch "*.pdf" }}
-                            <p style="margin-top: 10px;">
-                                <a href="{{ .RelPermalink }}" download style="display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--primary); text-decoration: none;">
+                            <p class="mt-2.5">
+                                <a href="{{ .RelPermalink }}" download class="inline-flex items-center gap-2 font-semibold text-primary no-underline">
                                     📄 Descargar {{ .Name }}
                                 </a>
                             </p>
