@@ -41,6 +41,15 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.MY_GITHUB_TOKEN }}
 
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install CSS dependencies and build Tailwind
+        run: npm ci && npm run build:css
+
       - name: Build
         run: hugo --minify
 

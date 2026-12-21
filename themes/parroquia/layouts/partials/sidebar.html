@@ -47,7 +47,7 @@
 {{ $hasRecent := (and $recentPages (ne .Section "sacramentos")) }}
 
 {{ if or $hasModule $hasRecent }}
-<aside class="sidebar-module">
+<aside class="sidebar-module shrink-0 w-[300px] max-[850px]:w-full max-[850px]:static bg-white p-[25px] rounded-2xl shadow-md border border-border sticky top-[90px]">
     {{ if $hasModule }}
         {{ if $sidebarModule.Title }}
         <h3>{{ $sidebarModule.Title }}</h3>
@@ -58,16 +58,16 @@
     {{ end }}
 
     {{ if $hasRecent }}
-    <div class="sidebar-recent-posts" {{ if $hasModule }}style="margin-top: 25px; padding-top: 20px; border-top: 1px solid var(--border-color);"{{ end }}>
-        <h4 style="font-size: 1.1rem; color: var(--primary); margin-bottom: 15px; font-weight: 600;">Últimas publicaciones</h4>
-        <ul style="list-style: none; padding: 0; margin: 0;">
+    <div class="sidebar-recent-posts {{ if $hasModule }}mt-[25px] pt-5 border-t border-border{{ end }}">
+        <h4 class="text-[1.1rem] text-primary mb-[15px] font-semibold">Últimas publicaciones</h4>
+        <ul class="list-none p-0 m-0">
             {{ range $recentPages }}
-            <li style="margin-bottom: 12px; line-height: 1.4;">
-                <a href="{{ .Permalink }}" style="color: var(--primary); text-decoration: none; font-weight: 500; font-size: 0.92rem; display: block; transition: var(--transition);">
+            <li class="mb-3 leading-[1.4]">
+                <a href="{{ .Permalink }}" class="text-primary no-underline font-medium text-[0.92rem] block transition-all duration-300">
                     {{ .Title }}
                 </a>
                 {{ if not .Date.IsZero }}
-                <span style="font-size: 0.8rem; color: var(--text-light); display: block; margin-top: 2px;">
+                <span class="text-[0.8rem] text-muted block mt-0.5">
                     📅 {{ .Date.Format "02-01-2006" }}
                 </span>
                 {{ end }}
