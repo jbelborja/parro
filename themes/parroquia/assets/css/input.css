@@ -70,14 +70,16 @@
     transform: rotate(-45deg) translate(5px, -6px);
   }
 
-  .main-nav {
-    @apply flex items-center;
-  }
-  .main-nav > ul {
-    @apply list-none flex gap-1.5 m-0 p-0 items-center flex-nowrap;
-  }
-  .main-nav > ul > li {
-    @apply relative flex items-center;
+  @media (min-width: 1025px) {
+    .main-nav {
+      @apply flex items-center;
+    }
+    .main-nav > ul {
+      @apply list-none flex gap-1.5 m-0 p-0 items-center flex-nowrap;
+    }
+    .main-nav > ul > li {
+      @apply relative flex items-center;
+    }
   }
 
   .main-nav a,
@@ -120,20 +122,22 @@
     .main-nav.open {
       @apply block;
     }
-    .main-nav ul {
-      @apply flex-col w-full items-stretch gap-1;
+    .main-nav > ul {
+      @apply flex-col w-full items-stretch gap-1 list-none m-0 p-0 flex;
     }
-    .main-nav li {
+    .main-nav > ul > li {
       @apply w-full block;
     }
+    @media (min-width: 1025px) {
     .main-nav {
-    @apply flex items-center;
-  }
-  .main-nav > ul {
-    @apply list-none flex gap-1.5 m-0 p-0 items-center flex-nowrap;
-  }
-  .main-nav > ul > li {
-    @apply relative flex items-center;
+      @apply flex items-center;
+    }
+    .main-nav > ul {
+      @apply list-none flex gap-1.5 m-0 p-0 items-center flex-nowrap;
+    }
+    .main-nav > ul > li {
+      @apply relative flex items-center;
+    }
   }
 
   .main-nav a,
