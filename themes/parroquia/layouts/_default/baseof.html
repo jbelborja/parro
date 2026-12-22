@@ -25,12 +25,12 @@
                 <span></span>
             </button>
 
-            <nav class="main-nav flex items-center" id="main-navigation">
-                <ul class="list-none flex gap-1.5 m-0 p-0 items-center flex-nowrap">
+            <nav class="main-nav" id="main-navigation">
+                <ul>
                     {{ $currentPage := . }}
                     {{ range .Site.Menus.main }}
                         {{ if .HasChildren }}
-                            <li class="has-dropdown relative flex items-center {{ if or ($currentPage.IsMenuCurrent "main" .) ($currentPage.HasMenuCurrent "main" .) }}active{{ end }}">
+                            <li class="has-dropdown {{ if or ($currentPage.IsMenuCurrent "main" .) ($currentPage.HasMenuCurrent "main" .) }}active{{ end }}">
                                 <span class="nav-link-dropdown" role="button" tabindex="0" aria-haspopup="true">
                                     <span>{{ .Name }}</span>
                                     <svg class="dropdown-icon w-2.5 h-2.5 stroke-current transition-transform duration-200 shrink-0 ml-0.5" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -44,7 +44,7 @@
                                 </ul>
                             </li>
                         {{ else }}
-                            <li class="relative flex items-center {{ if $currentPage.IsMenuCurrent "main" . }}active{{ end }}">
+                            <li class="{{ if $currentPage.IsMenuCurrent "main" . }}active{{ end }}">
                                 <a href="{{ .URL | relLangURL }}"><span>{{ .Name }}</span></a>
                             </li>
                         {{ end }}

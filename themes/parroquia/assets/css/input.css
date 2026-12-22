@@ -70,6 +70,16 @@
     transform: rotate(-45deg) translate(5px, -6px);
   }
 
+  .main-nav {
+    @apply flex items-center;
+  }
+  .main-nav > ul {
+    @apply list-none flex gap-1.5 m-0 p-0 items-center flex-nowrap;
+  }
+  .main-nav > ul > li {
+    @apply relative flex items-center;
+  }
+
   .main-nav a,
   .main-nav .nav-link-dropdown {
     @apply no-underline text-body font-medium text-[0.92rem] px-[13px] py-2 rounded-lg inline-flex items-center gap-1.5 whitespace-nowrap transition-all duration-300 cursor-pointer select-none leading-none h-[38px];
@@ -116,7 +126,17 @@
     .main-nav li {
       @apply w-full block;
     }
-    .main-nav a,
+    .main-nav {
+    @apply flex items-center;
+  }
+  .main-nav > ul {
+    @apply list-none flex gap-1.5 m-0 p-0 items-center flex-nowrap;
+  }
+  .main-nav > ul > li {
+    @apply relative flex items-center;
+  }
+
+  .main-nav a,
     .main-nav .nav-link-dropdown {
       @apply w-full h-auto px-3.5 py-3 justify-start;
     }
