@@ -8,16 +8,25 @@ import {
   RefreshControl,
 } from 'react-native';
 import * as WebBrowser from 'expo-web-browser';
-import { fetchLatestContent } from '../services/content';
+import {
+  fetchLatestContent,
+  type ContentItem,
+  type ContentSection,
+} from '../services/content';
 import { colors } from '../theme';
 
+const TABS: { id: ContentSection; label: string }[] = [
+  { id: 'noticias', label: 'Noticias' },
+  { id: 'toma-y-lee', label: 'Toma y lee' },
+];
+
 export default function HomeScreen() {
-  const [activeTab, setActiveTab] = useState('noticias');
-  const [items, setItems] = useState([]);
+  const [activeTab, setActiveTab] = useState<ContentSection>('noticias');
+  const [items, setItems] = useState<ContentItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
 
-  const loadData = useCallback(async (tab, isRefresh = false) => {
+  const loadData = useCallback(async (tab: ContentSection, isRefresh = false) => {
     if (!isRefresh) setLoading(true);
     const data = await fetchLatestContent(tab);
     setItems(data);
@@ -34,12 +43,12 @@ export default function HomeScreen() {
     setRefreshing(false);
   };
 
-  const handleOpenItem = async (item) => {
+  const handleOpenItem = async (item: ContentItem) => {
     const targetUrl = item.pdf || item.permalink;
     if (targetUrl) await WebBrowser.openBrowserAsync(targetUrl);
   };
 
-  const cleanSummary = (text) => {
+  const cleanSummary = (text?: string) => {
     if (!text) return '';
     let cleaned = text.replace(/!\[.*?\]\(.*?\)/g, '');
     cleaned = cleaned.replace(/\[(.*?)\]\(.*?\)/g, '$1');
@@ -58,11 +67,11 @@ export default function HomeScreen() {
       .replace(/&mdash;/g, '—')
       .replace(/&laquo;/g, '«')
       .replace(/&raquo;/g, '»')
-      .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)));
+      .replace(/&#(\d+);/g, (_, code: string) => String.fromCharCode(Number(code)));
     return cleaned.trim();
   };
 
-  const renderItem = ({ item }) => {
+  const renderItem = ({ item }: { item: ContentItem }) => {
     const summary = cleanSummary(item.summary);
     const isNoticias = activeTab === 'noticias';
     return (
@@ -117,10 +126,7 @@ export default function HomeScreen() {
     <View className="flex-1 bg-bg">
       {/* Tab selector — inspirado en el menú principal de la web */}
       <View className="flex-row bg-white border-b border-border shadow-sm">
-        {[
-          { id: 'noticias', label: 'Noticias' },
-          { id: 'toma-y-lee', label: 'Toma y lee' },
-        ].map((tab) => (
+        {TABS.map((tab) => (
           <TouchableOpacity
             key={tab.id}
             className={`flex-1 py-[13px] px-2 items-center border-b-[3px] ${

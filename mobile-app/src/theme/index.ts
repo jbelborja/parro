@@ -23,7 +23,7 @@ export const colors = {
   textLight: '#94a3b8',
   white: '#ffffff',
   border: '#e2e8f0',
-};
+} as const;
 
 /**
  * Sombras equivalentes a --shadow-sm / --shadow-md / --shadow-lg
@@ -40,25 +40,25 @@ export const shadows = {
   md: {
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.10,
+    shadowOpacity: 0.1,
     shadowRadius: 6,
     elevation: 3,
   },
   lg: {
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 10 },
-    shadowOpacity: 0.10,
+    shadowOpacity: 0.1,
     shadowRadius: 15,
     elevation: 6,
   },
-};
+} as const;
 
 /** Border radii equivalentes a --radius-md / --radius-lg */
 export const radius = {
   sm: 6,
   md: 8,   // --radius-md: 0.5rem
   lg: 16,  // --radius-lg: 1rem
-};
+} as const;
 
 /**
  * Tipografía — Inter en React Native.
@@ -94,4 +94,4 @@ export const typography = {
     normal: 24,  // cuerpo (line-height 1.6 del web)
     loose: 26,
   },
-};
+} as const;

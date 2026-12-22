@@ -1,9 +1,3 @@
-module.exports = function (api) {
-  api.cache(true);
-  return {
-    presets: [
-      ["babel-preset-expo", { jsxImportSource: "nativewind" }],
-      "nativewind/babel",
-    ],
-  };
-};
+const { createBabelConfig } = require('@jbelborja/expo-kit/babel');
+
+module.exports = createBabelConfig();

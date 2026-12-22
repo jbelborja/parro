@@ -1,6 +1,3 @@
-const { getDefaultConfig } = require("expo/metro-config");
-const { withNativeWind } = require("nativewind/metro");
+const { createMetroConfig } = require('@jbelborja/expo-kit/metro');
 
-const config = getDefaultConfig(__dirname);
-
-module.exports = withNativeWind(config, { input: "./global.css" });
+module.exports = createMetroConfig(__dirname);

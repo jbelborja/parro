@@ -1,10 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import { Alert, View, Text, Switch } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import type { Category } from '../config/categories';
 import { subscribeToTopic, unsubscribeFromTopic } from '../services/notifications';
 import { colors } from '../theme';
 
-export default function CategoryToggle({ category }) {
+interface CategoryToggleProps {
+  category: Category;
+}
+
+export default function CategoryToggle({ category }: CategoryToggleProps) {
   const [isEnabled, setIsEnabled] = useState(false);
   const { id, label, description, icon, topic } = category;
   const storageKey = `@subscription_${id}`;
@@ -21,7 +26,7 @@ export default function CategoryToggle({ category }) {
     loadState();
   }, [storageKey]);
 
-  const toggleSwitch = async (newValue) => {
+  const toggleSwitch = async (newValue: boolean) => {
     const previousValue = isEnabled;
     setIsEnabled(newValue);
     try {

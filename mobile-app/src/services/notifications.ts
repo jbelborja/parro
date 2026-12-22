@@ -1,4 +1,4 @@
-import messaging from '@react-native-firebase/messaging';
+import messaging, { type FirebaseMessagingTypes } from '@react-native-firebase/messaging';
 import * as Notifications from 'expo-notifications';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as WebBrowser from 'expo-web-browser';
@@ -15,7 +15,7 @@ Notifications.setNotificationHandler({
 /**
  * Solicita permisos de notificación al usuario
  */
-export async function requestPermissions() {
+export async function requestPermissions(): Promise<boolean> {
   const authStatus = await messaging().requestPermission();
   const enabled =
     authStatus === messaging.AuthorizationStatus.AUTHORIZED ||
@@ -26,9 +26,9 @@ export async function requestPermissions() {
 
 /**
  * Suscribe a un topic de FCM
- * @param {string} topic - Nombre del tema al que suscribirse
+ * @param topic - Nombre del tema al que suscribirse
  */
-export async function subscribeToTopic(topic) {
+export async function subscribeToTopic(topic: string): Promise<boolean> {
   try {
     const permissionGranted = await requestPermissions();
     if (!permissionGranted) return false;
@@ -43,10 +43,9 @@ export async function subscribeToTopic(topic) {
 }
 
 /**
- * Cancela la suscripción a un topic de FCM
- * @param {string} topic - Nombre del tema del que desuscribirse
+ * Limpia suscripciones obsoletas de AsyncStorage
  */
-export async function clearObsoleteSubscriptions() {
+export async function clearObsoleteSubscriptions(): Promise<void> {
   try {
     await AsyncStorage.removeItem('@subscription_actividades');
   } catch (e) {
@@ -56,9 +55,9 @@ export async function clearObsoleteSubscriptions() {
 
 /**
  * Cancela la suscripción a un topic de FCM
- * @param {string} topic - Nombre del tema del que desuscribirse
+ * @param topic - Nombre del tema del que desuscribirse
  */
-export async function unsubscribeFromTopic(topic) {
+export async function unsubscribeFromTopic(topic: string): Promise<boolean> {
   try {
     await messaging().unsubscribeFromTopic(topic);
     console.log(`Desuscrito de ${topic}`);
@@ -72,9 +71,9 @@ export async function unsubscribeFromTopic(topic) {
 /**
  * Configura los manejadores de notificaciones
  */
-export function setupNotificationHandlers() {
+export function setupNotificationHandlers(): () => void {
   // Maneja notificaciones cuando la app está en background y el usuario la toca
-  messaging().onNotificationOpenedApp(remoteMessage => {
+  messaging().onNotificationOpenedApp((remoteMessage) => {
     console.log('Notificación abrió la app desde background:', remoteMessage.notification);
     abrirUrlDeNotificacion(remoteMessage);
   });
@@ -82,7 +81,7 @@ export function setupNotificationHandlers() {
   // Maneja notificaciones cuando la app estaba completamente cerrada
   messaging()
     .getInitialNotification()
-    .then(remoteMessage => {
+    .then((remoteMessage) => {
       if (remoteMessage) {
         console.log('Notificación abrió la app desde estado inactivo:', remoteMessage.notification);
         abrirUrlDeNotificacion(remoteMessage);
@@ -90,9 +89,9 @@ export function setupNotificationHandlers() {
     });
 
   // Escuchar notificaciones en primer plano
-  const unsubscribeForeground = messaging().onMessage(async remoteMessage => {
+  const unsubscribeForeground = messaging().onMessage(async (remoteMessage) => {
     console.log('Notificación en primer plano!', remoteMessage);
-    
+
     // Mostramos la notificación localmente
     await Notifications.scheduleNotificationAsync({
       content: {
@@ -103,10 +102,10 @@ export function setupNotificationHandlers() {
       trigger: null,
     });
   });
-  
+
   // Escuchar taps en las notificaciones locales (mostradas en primer plano)
-  const subscription = Notifications.addNotificationResponseReceivedListener(response => {
-    const data = response.notification.request.content.data;
+  const subscription = Notifications.addNotificationResponseReceivedListener((response) => {
+    const data = response.notification.request.content.data as { url?: string } | undefined;
     if (data?.url) {
       WebBrowser.openBrowserAsync(data.url);
     }
@@ -121,8 +120,9 @@ export function setupNotificationHandlers() {
 /**
  * Helper para abrir URL si viene en la data
  */
-function abrirUrlDeNotificacion(remoteMessage) {
-  if (remoteMessage?.data?.url) {
-    WebBrowser.openBrowserAsync(remoteMessage.data.url);
+function abrirUrlDeNotificacion(remoteMessage: FirebaseMessagingTypes.RemoteMessage): void {
+  const url = remoteMessage?.data?.url;
+  if (typeof url === 'string' && url) {
+    WebBrowser.openBrowserAsync(url);
   }
 }

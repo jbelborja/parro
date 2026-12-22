@@ -1,4 +1,4 @@
-import './global.css';
+import '../global.css';
 import React, { useState } from 'react';
 import {
   SafeAreaView,
@@ -9,14 +9,16 @@ import {
   TouchableOpacity,
   Dimensions,
 } from 'react-native';
-import HomeScreen from './src/screens/HomeScreen';
-import SettingsScreen from './src/screens/SettingsScreen';
-import { colors } from './src/theme';
+import HomeScreen from './screens/HomeScreen';
+import SettingsScreen from './screens/SettingsScreen';
+import { colors } from './theme';
 
 const { width } = Dimensions.get('window');
 
+type RootTab = 'home' | 'settings';
+
 export default function App() {
-  const [currentScreen, setCurrentScreen] = useState('home'); // 'home' | 'settings'
+  const [currentScreen, setCurrentScreen] = useState<RootTab>('home');
 
   return (
     <SafeAreaView className="flex-1 bg-white">
@@ -27,7 +29,7 @@ export default function App() {
         {/* Logo — mismo tratamiento que .logo-container img (height: 48px en web) */}
         <View className="items-center justify-center py-2.5 px-5">
           <Image
-            source={require('./assets/logo.png')}
+            source={require('../assets/logo.png')}
             style={{ width: Math.min(width - 40, 380), height: 48 }}
             resizeMode="contain"
           />
