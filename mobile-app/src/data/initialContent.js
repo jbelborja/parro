@@ -38,6 +38,13 @@ export const initialContent = {
     {
       "date": "2026-10-13",
       "pdf": "",
+      "permalink": "https://la-vid.org/noticias/loteria/",
+      "summary": "<style>\n  body {\n    background-color: #fdd9e7; /* color crema */\n  }\n</style>\n<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/sorteo.jpeg\" alt=\"sorteo.jpeg\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/920eded1-39c2-4fdb-ae6f-888187b06c81.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/02a331c2-7854-40d5-bd47-f7e28830aecc.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/86c767d4-8948-4589-8aa9-fe4057a5e4b0.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/0152bae8-57c4-46b0-9e6e-fc2272af6abe.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/205510a4-06cb-44d4-ac4c-a4026cdf730a.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/912916ac-ad8c-4b0a-aca4-d1e57513b8d2.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/b58a1ced-9402-440c-be23-8c707164b4cb.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/d214661d-a438-41c4-afed-f1603e349037.jpeg\" alt=\"\">\n</p>",
+      "title": "Rifaa, campaña de juguetes y mercadillo."
+    },
+    {
+      "date": "2026-10-13",
+      "pdf": "",
       "permalink": "https://la-vid.org/noticias/chosen/",
       "summary": "<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/chosen/chosen1.jpg\" alt=\"\">\n</p>\n<p>Orgnizado por el grupo de jóvenes. Al final habrá coloquio y\npalomitas para todos.</p>",
       "title": "Primer capitulo de la sexta temporada."
@@ -48,13 +55,6 @@ export const initialContent = {
       "permalink": "https://la-vid.org/noticias/comuniona/",
       "summary": "<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/noticias/comuniona/cat-infantil.pdf\" download>![Formulario de inscripción]</a>\n  \n</p>",
       "title": "Inscripcion para la catequesis de comunión"
-    },
-    {
-      "date": "2026-10-13",
-      "pdf": "",
-      "permalink": "https://la-vid.org/noticias/loteria/",
-      "summary": "<style>\n  body {\n    background-color: #fdd9e7; /* color crema */\n  }\n</style>\n<p>\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/920eded1-39c2-4fdb-ae6f-888187b06c81.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/02a331c2-7854-40d5-bd47-f7e28830aecc.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/86c767d4-8948-4589-8aa9-fe4057a5e4b0.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/0152bae8-57c4-46b0-9e6e-fc2272af6abe.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/205510a4-06cb-44d4-ac4c-a4026cdf730a.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/912916ac-ad8c-4b0a-aca4-d1e57513b8d2.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/b58a1ced-9402-440c-be23-8c707164b4cb.jpeg\" alt=\"\">\n\n\n\n\n\n  \n  \n    \n  \n\n\n<img src=\"/noticias/loteria/../../images/agape%20fotos/d214661d-a438-41c4-afed-f1603e349037.jpeg\" alt=\"\">\n</p>",
-      "title": "Campaña de juguetes y mercadillo."
     },
     {
       "date": "2026-10-11",
