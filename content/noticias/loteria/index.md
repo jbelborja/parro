@@ -3,7 +3,7 @@ categories:
 - actual
 date: '2026-10-13'
 draft: false
-title: Campaña de juguetes y mercadillo.
+title: Rifaa, campaña de juguetes y mercadillo.
 ---
 
 <style>
@@ -11,6 +11,7 @@ title: Campaña de juguetes y mercadillo.
     background-color: #fdd9e7; /* color crema */
   }
 </style>
+![sorteo.jpeg](../../images/agape%20fotos/sorteo.jpeg)
 ![](../../images/agape%20fotos/920eded1-39c2-4fdb-ae6f-888187b06c81.jpeg)
 ![](../../images/agape%20fotos/02a331c2-7854-40d5-bd47-f7e28830aecc.jpeg)
 ![](../../images/agape%20fotos/86c767d4-8948-4589-8aa9-fe4057a5e4b0.jpeg)
