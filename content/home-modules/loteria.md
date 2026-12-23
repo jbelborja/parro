@@ -1,6 +1,5 @@
 ---
 title: "Loteria de Navidad "
-draft: false
+draft: true
 ---
-[![Loteria](../images/loteria.jpg)](../noticias/loteria)
-
+[![Fotos](../images/loteria.jpg)](../noticias/loteria)
