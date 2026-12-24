@@ -171,6 +171,13 @@ export const initialContent = {
   ],
   "toma-y-lee": [
     {
+      "date": "2026-12-25",
+      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-25/26-12-20%20IV%20adviento%20b.pdf",
+      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-25/",
+      "summary": "<p>El nombre de la virgen era Maria   LC. 1-27\n\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n    \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-26-12-25/26-12-25%20Navidad%20B.pdf\" download>26-12-25 Navidad B.pdf</a>\n  \n</p>",
+      "title": "Navidad  2026-12-25"
+    },
+    {
       "date": "2026-12-20",
       "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-20/26-12-20%20IV%20adviento%20b.pdf",
       "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-26-12-20/",
@@ -512,13 +519,6 @@ export const initialContent = {
       "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-08-02/",
       "summary": "<p>Brille asi vuestra luz entre los hombres&hellip; Mt 5,16</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-08-02/26-02-08-v-to-a.pdf\" download>26-02-08 V TO- A</a>\n  \n</p>",
       "title": "Domingo 08.02.2026"
-    },
-    {
-      "date": "2026-02-01",
-      "pdf": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-01-02/26-02-01-tl-a.pdf",
-      "permalink": "https://la-vid.org/toma-y-lee/toma-y-lee-domingo-01-02/",
-      "summary": "<p>Lesenseñaba diciendo&hellip; Bienaventurados&hellip; MT 5,2</p>\n<p>\n\n\n\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n    <a href=\"/toma-y-lee/toma-y-lee-domingo-01-02/26-02-01-tl-a.pdf\" download>26-02-01 TL- A</a>\n  \n</p>",
-      "title": "Domingo 01.02.2026"
     }
   ]
 };
