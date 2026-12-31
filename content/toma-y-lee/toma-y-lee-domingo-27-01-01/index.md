@@ -1,6 +1,6 @@
 ---
-title: "Toma y Lee 2026-12-27"
-date: 2026-12-27T00:00:00Z
+title: "Toma y Lee 2027-01-01"
+date: 2027-01-01T00:00:00Z
 categories: ["toma-y-lee"]
 draft: false
 ---
